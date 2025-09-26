@@ -5,23 +5,37 @@ Analicemos ¿Qué ocurre en cada caso presentado anteriormente con los operadore
 Respuesta:
 
 Se desarrolla con la prioridad de operadores aritméticos:
+
 (3 + 7) * 10  // 100  -Es decir primero paréntesis, luego multiplicación.
+
 3 + 7 * 10    // 73   -Acá va la multiplicación antes que la suma.
+
 2 ** 3 ** 2   // 512  -Y la exponenciación va de derecha a izquierda.
 
 Aquí incrementa o decrementa:
+
 let inicio = 5;
+
 ++inicio;  // 6 -Incrementa y luego devuelve.
+
 inicio++;  // 6 -Devuelve y luego incrementa.
+
 --inicio;  // 5 -Decrementa y devuelve.
+
 inicio--;  // 5 -Devuelve y luego decrementa.
 
 Finalmente  se hace la asignación compuesta, en donde cada operación se hace sobre el valor actual y se vuelve a asignar:
+
 let x=1, y=2, z=3;
+
 x = y;   -Obteniendo 2.
+
 x += z;  -Obteniendo 5.
+
 x *= y;  -Obteniendo 10.
+
 x /= y;  -Obteniendo 5.
+
 x %= x;  -Obteniendo 0.
 
 En JS permite esto porque no es algo tan complicado de escribir y es bastante dinámico, ya que convierte valores según el contexto, usa reglas de precedencia o de orfen claras y permite flexibilidad.
